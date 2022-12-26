@@ -1,4 +1,4 @@
-## [Home](https://github.com/BryanG4C0/avengers/wiki)
+## [Home](/)
 # Body
 
 ### Footer
